@@ -1,0 +1,17 @@
+Welcome to the Rest-Api-By-Arunkumar wiki!
+
+```
+{
+    "bays":[
+        {
+            "id":1,
+            "state":"available",
+            "kind":"standard"
+        },{
+            "id":2,
+            "state":"service",
+            "kind":"jumbo"
+        }
+    ]
+}
+```
