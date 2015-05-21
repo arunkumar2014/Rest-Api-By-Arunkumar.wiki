@@ -2,23 +2,22 @@ Welcome to the Rest-Api-By-Arunkumar wiki!
 
 ```
 {
-    "bays":[
-        {
-            "id":1,
-            "state":"available",
-            "kind":"standard"
-        },{
-            "id":2,
-            "state":"service",
-            "kind":"jumbo"
-        }
-    ]
+     "bays":[
+         {
+             "id":1,
+             "state":"available",
+             "kind":"standard"
+         },{
+             "id":2,
+             "state":"service",
+             "kind":"jumbo"
+         }
+     ]
 }
 ```
 
-
-
-@
+#+BEGIN_EXAMPLE
+```
 {
     "bays":[
         {
@@ -32,4 +31,5 @@ Welcome to the Rest-Api-By-Arunkumar wiki!
         }
     ]
 }
-@
+```
+#+END_EXAMPLE
