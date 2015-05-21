@@ -1,5 +1,5 @@
 Welcome to the Rest-Api-By-Arunkumar wiki!
-
+#+BEGIN_QUOTE
 ```
 {
      "bays":[
@@ -15,6 +15,7 @@ Welcome to the Rest-Api-By-Arunkumar wiki!
      ]
 }
 ```
+#+END_QUOTE
 
 #+BEGIN_EXAMPLE
 ```
